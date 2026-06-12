@@ -1,0 +1,28 @@
+img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  filter: brightness(0.1);
+}
+.flippedCard {
+  width: 200px;
+  height: 200px;
+  filter: brightness(1);
+
+  transform: rotateY(180deg);
+  display: block;
+}
+
+#app {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  gap: 20px;
+}
+
+#image-container {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  gap: 20px;
+}
